@@ -1,0 +1,7 @@
+project_id = "hrtvgakkumtrgsfaxjvp"
+
+[functions.extract-quotation]
+verify_jwt = false
+
+[functions.send-invite]
+verify_jwt = true
